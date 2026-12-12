@@ -4,7 +4,7 @@ class: hackathon
 
 # About the hackathon
 
-<div>The course’s <a href="https://colab.research.google.com/drive/1owkYjuRGkx050LQnM3b3yTzd0Dr2XbeV">Kaggle competition rules</a> apply with these exceptions.</div><br>
+<div>The course’s <a href="https://colab.research.google.com/drive/1owkYjuRGkx050LQnM3b3yTzd0Dr2XbeV">Kaggle competition rules</a> apply with these exceptions.</div>
 
 <div class="check-in">
   <carbon-camera />
@@ -34,6 +34,11 @@ class: hackathon
 <div class="penalty">
   <carbon-warning-alt-filled class="text-amber-500" />
   <div>If the code does not reproduce the LB score, <b>lower value is taken and a penalty is applied.</b></div>
+</div>
+
+<div class="penalty">
+  <carbon-misuse class="text-red-600" />
+  <div>Teams that break the rules <b>can't be winners</b> (see slide 4), regardless of their LB score.</div>
 </div>
 
 <style>
