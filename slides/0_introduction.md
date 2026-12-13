@@ -19,7 +19,7 @@ class: hackathon
 
 <div class="allowed">
   <strong><carbon-machine-learning-model /> Models</strong>
-  <div>Any NN/DL model on CPU, GPU or TPU in Colab infrastructure.</div>
+  <div>Any Classical ML or DL model on CPU, GPU or TPU in Colab infrastructure.</div>
   <strong><carbon-settings /> Techniques</strong>
   <div>Engineer features, tune hyperparameters and optimizers, regularize,<br>under- or oversample, use stepwise selection and reduce dimensions.</div>
   <strong><carbon-chat-bot /> LLMs</strong>
@@ -38,7 +38,7 @@ class: hackathon
 
 <div class="penalty">
   <carbon-misuse class="text-red-600" />
-  <div>Teams that break the rules <b>can't be winners</b> (see slide 4), regardless of their LB score.</div>
+  <div>Teams that break the rules <b>can't be Hackathon winners</b> (see slide 4), regardless of their LB score.</div>
 </div>
 
 <style>
@@ -135,7 +135,7 @@ class: perks
 
 <div class="notice">
   <carbon-calendar />
-  <div>We’ll announce hackathon grades within <b>5 working days</b>.</div>
+  <div>We’ll announce hackathon grades within <b>10 calendar days</b>.</div>
 </div>
 
 <div class="notice">
@@ -187,3 +187,21 @@ class: perks
 }
 .bar span { height: 0.8em; background: var(--slidev-theme-primary); }
 </style>
+
+
+---
+layout: center
+class: text-center
+hideInToc: true
+---
+
+<br>
+
+# Hackathon Challenge
+
+---
+layout: none
+title: Which buoys checked in?
+---
+
+<BuoyCallsigns />
